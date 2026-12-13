@@ -1,10 +1,13 @@
-# PS Games 🎮
+# PS Games
 
-Catálogo estático no estilo PlayStation com **mais de 3.300 jogos de PS4 e PS5**, capas oficiais, trailers, filtros e biblioteca pessoal.
+Catálogo estático no estilo PlayStation com **3.384 jogos de PS4 e PS5**, capas oficiais, trailers, filtros e biblioteca pessoal.
+
+**Site publicado:** https://tiagoxxdev.github.io/ps-games/
 
 ## Recursos
 
-- Catálogo com **3.384 jogos** (listas oficiais da Wikipédia) e capas reais via CDN da Steam e Wikipédia.
+- Catálogo com **3.384 jogos** (listas oficiais da Wikipédia) e **3.102 capas** reais via CDN da Steam e Wikipédia.
+- **1.855 trailers** oficiais (Steam); nos demais jogos, o botão abre a busca do YouTube.
 - Todo jogo de PS4 também aparece como **jogável no PS5** (retrocompatibilidade).
 - Filtros por plataforma, gênero, busca por nome/estúdio e ordenação.
 - Página de detalhes com banner, nota, descrição e **trailer oficial** (quando disponível).
