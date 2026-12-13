@@ -1,0 +1,8 @@
+# dependências / temporários
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# saída do gerador de divergências
+tools/trailers-mismatch.json

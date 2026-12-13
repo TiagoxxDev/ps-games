@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark" data-accent="blue" data-motion="on" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#070b14" />
+  <meta name="description" content="Catálogo com mais de 3.000 jogos PlayStation 4 e PlayStation 5: capas, trailers, filtros e biblioteca." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PS Games · Catálogo PS4 & PS5" />
+  <meta property="og:description" content="Mais de 3.000 jogos de PS4 e PS5 com capas, trailers, filtros e biblioteca pessoal." />
+  <meta property="og:locale" content="pt_BR" />
+  <title>PS Games · Catálogo PS4 & PS5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="PS Games - início">
+      <img class="brand-mark" src="assets/logo.svg" alt="" width="38" height="38" />
+      <span class="brand-name">PS <span>Games</span></span>
+    </a>
+
+    <nav class="mainnav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" /></svg>
+        </span>
+        <input id="search" type="search" placeholder="Buscar jogo..." autocomplete="off" aria-label="Buscar jogo" />
+      </div>
+      <button class="icon-btn" id="openLibrary" aria-label="Abrir biblioteca" title="Biblioteca">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        </svg>
+        <span class="lib-count" id="libCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="openSettings" aria-label="Abrir configurações" title="Configurações">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Destaque -->
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+    <img class="hero-media" id="heroMedia" alt="" aria-hidden="true" />
+    <div class="hero-inner container">
+      <div class="hero-copy">
+        <span class="hero-badge" id="heroBadge">Em destaque</span>
+        <h1 class="hero-title" id="heroTitle"></h1>
+        <p class="hero-desc" id="heroDesc"></p>
+        <div class="hero-meta" id="heroMeta"></div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroDetails">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+            Ver detalhes
+          </button>
+          <button class="btn btn-ghost" id="heroAdd">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+            Biblioteca
+          </button>
+        </div>
+      </div>
+      <img class="hero-cover" id="heroCover" alt="" />
+    </div>
+    <div class="hero-dots" id="heroDots" role="tablist" aria-label="Jogos em destaque"></div>
+  </section>
+
+  <!-- Catálogo -->
+  <section class="section container" id="catalogo">
+    <div class="section-head">
+      <h2>Catálogo</h2>
+      <span class="section-count" id="resultCount"></span>
+    </div>
+
+    <div class="filters">
+      <div class="segmented" id="platformTabs" role="tablist" aria-label="Plataforma"></div>
+      <div class="chips" id="genreChips" aria-label="Gêneros"></div>
+      <label class="sort">
+        <span>Ordenar:</span>
+        <select id="sortSelect">
+          <option value="featured">Destaques</option>
+          <option value="rating">Melhor nota</option>
+          <option value="year">Mais recente</option>
+          <option value="title">A – Z</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="grid" id="gamesGrid"></div>
+    <p class="empty" id="emptyState" hidden>
+      <svg class="empty-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="6" />
+        <path d="M6 11h4M8 9v4M15.5 10h.01M18 12.5h.01" />
+      </svg>
+      <span>Nenhum jogo encontrado com esses filtros.</span>
+    </p>
+    <div class="load-more" id="loadMoreWrap" hidden>
+      <button class="btn btn-ghost" id="loadMore">Carregar mais jogos</button>
+    </div>
+  </section>
+
+  <!-- Biblioteca -->
+  <section class="section container" id="biblioteca">
+    <div class="section-head">
+      <h2>Sua biblioteca</h2>
+      <span class="section-count" id="libraryCount"></span>
+    </div>
+    <div class="grid" id="libraryGrid"></div>
+    <p class="empty" id="libraryEmpty">
+      <svg class="empty-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      </svg>
+      <span>Sua biblioteca está vazia. Use o botão <strong>“＋”</strong> em qualquer jogo para adicioná-lo.</span>
+    </p>
+  </section>
+
+  <!-- Sobre -->
+  <section class="section container about" id="sobre">
+    <h2>Sobre o site</h2>
+    <p>
+      Catálogo no estilo PlayStation com mais de <strong>3.000 jogos</strong> de <strong>PS4</strong> e <strong>PS5</strong>.
+      Filtre por plataforma e gênero, busque pelo nome, veja detalhes, trailers e monte sua biblioteca.
+      Seus favoritos e configurações ficam salvos neste navegador.
+    </p>
+    <p class="muted">Projeto de estudo — sem afiliação com a Sony. Capas e trailers vêm de fontes públicas (Steam e Wikimedia).</p>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">
+        <img class="brand-mark small" src="assets/logo.svg" alt="" width="26" height="26" />
+        <span class="brand-name small">PS<span>Games</span></span>
+      </span>
+      <p>© <span id="year"></span> · Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalhes -->
+  <div class="modal" id="gameModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-close" data-close aria-label="Fechar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+             stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+      <div class="modal-body" id="gameModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Modal de configurações -->
+  <div class="modal" id="settingsModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card settings-card" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+      <button class="modal-close" data-close aria-label="Fechar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+             stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+      <h2 id="sTitle">Configurações</h2>
+
+      <div class="setting">
+        <div class="setting-label">
+          <strong>Tema</strong>
+          <small>Escuro ou claro</small>
+        </div>
+        <div class="segmented small" id="themeSeg">
+          <button data-theme-set="dark">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" fill="currentColor" /></svg>
+            Escuro
+          </button>
+          <button data-theme-set="light">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+            Claro
+          </button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div class="setting-label">
+          <strong>Cor de destaque</strong>
+          <small>Muda botões e detalhes</small>
+        </div>
+        <div class="swatches" id="accentSwatches">
+          <button data-accent-set="blue" style="--sw:#0070d1" aria-label="Azul"></button>
+          <button data-accent-set="red" style="--sw:#e11d48" aria-label="Vermelho"></button>
+          <button data-accent-set="green" style="--sw:#10b981" aria-label="Verde"></button>
+          <button data-accent-set="purple" style="--sw:#8b5cf6" aria-label="Roxo"></button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div class="setting-label">
+          <strong>Animações</strong>
+          <small>Efeitos de transição</small>
+        </div>
+        <div class="segmented small" id="motionSeg">
+          <button data-motion-set="on">Ligadas</button>
+          <button data-motion-set="off">Desligadas</button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div class="setting-label">
+          <strong>Densidade</strong>
+          <small>Tamanho dos cartões</small>
+        </div>
+        <div class="segmented small" id="densitySeg">
+          <button data-density-set="comfortable">Conforto</button>
+          <button data-density-set="compact">Compacto</button>
+        </div>
+      </div>
+
+      <button class="btn btn-ghost danger" id="resetSettings">Restaurar padrões</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/appids.js"></script>
+  <script src="js/covers.js"></script>
+  <script src="js/covers-auto.js"></script>
+  <script src="js/trailers.js"></script>
+  <script src="js/trailers-extra.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
