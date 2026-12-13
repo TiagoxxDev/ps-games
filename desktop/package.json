@@ -37,7 +37,11 @@
     "portable": {
       "artifactName": "PSGames-${version}-portable.exe"
     },
-    "compression": "maximum"
+    "electronLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "compression": "store"
   },
   "devDependencies": {
     "electron": "^45.7.0",
