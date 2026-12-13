@@ -1,0 +1,46 @@
+{
+  "name": "ps-games",
+  "productName": "PS Games",
+  "version": "1.0.0",
+  "description": "Catalogo PS4/PS5 com capas, trailers, filtros e biblioteca",
+  "main": "main.js",
+  "author": "TiagoxxDev",
+  "license": "MIT",
+  "scripts": {
+    "prepare:site": "node prepare.mjs",
+    "icon": "node tools/make-icon.mjs",
+    "start": "node prepare.mjs && electron .",
+    "dist": "node prepare.mjs && electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.tiagoxxdev.psgames",
+    "productName": "PS Games",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "site/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "portable": {
+      "artifactName": "PSGames-${version}-portable.exe"
+    },
+    "compression": "maximum"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

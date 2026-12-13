@@ -27,6 +27,7 @@ js/covers.js        capas extras (Wikimedia)
 js/app.js           lógica da interface
 assets/logo.svg     logo do site
 tools/              geradores do catálogo e dos trailers
+desktop/            app desktop em Electron (gera PSGames.exe)
 ```
 
 ## Regerar dados
@@ -43,5 +44,15 @@ Abra `index.html` no navegador ou use um servidor simples:
 ```bash
 npx serve .
 ```
+
+## App desktop (.exe)
+
+```powershell
+cd desktop
+npm install
+npm run dist
+```
+
+Gera `desktop/dist/PSGames-1.0.0-portable.exe` (x64, portátil, sem instalação). Detalhes em `desktop/README.md`.
 
 > Projeto de estudo, sem afiliação com a Sony. Capas e trailers pertencem aos respectivos donos.

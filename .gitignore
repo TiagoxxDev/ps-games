@@ -4,5 +4,9 @@ node_modules/
 Thumbs.db
 *.log
 
+# app desktop (gerados)
+desktop/site/
+desktop/dist/
+
 # saída do gerador de divergências
 tools/trailers-mismatch.json
