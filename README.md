@@ -3,6 +3,7 @@
 Catálogo estático no estilo PlayStation com **3.384 jogos de PS4 e PS5**, capas oficiais, trailers, filtros e biblioteca pessoal.
 
 **Site publicado:** https://tiagoxxdev.github.io/ps-games/
+**App para Windows (.exe):** https://github.com/TiagoxxDev/ps-games/releases/latest
 
 ## Recursos
 
